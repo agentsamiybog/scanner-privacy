@@ -1,0 +1,35 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Cryptokiller — Privacy Policy</title><link rel="stylesheet" href="style.css"></head><body>
+<h1>Cryptokiller — Privacy Policy</h1>
+<p>Cryptokiller ("we") is a web application for phones, installed from <code>https://zf-cryptokiller.com</code> onto the home screen, that shows analysis of crypto pairs of the Pocket Option platform. This policy explains exactly what the application does with data.</p>
+<h2>1. What we store to verify your access</h2>
+<p>Analysis in Cryptokiller is available with an access plan issued by the service manager. To know which plan belongs to which installation of the application, we keep, in our access database:</p><ul>
+<li>your access code (format <code>CRK-XXXXX</code>) — shown to you on screen so that you can send it to your manager;</li>
+<li>your access plan, its expiry date and the number of analyses used today (used to enforce the plan's daily limit);</li>
+<li>a one-way fingerprint (SHA-256) of the installation ID described below, and the time of the first and the last check.</li></ul>
+<p>We do not store your name, email, phone number, address or any Pocket Option account data.</p>
+<h2>2. The installation ID</h2>
+<p>On first run the application generates a random installation ID with the browser's cryptographic random generator. It is not derived from your identity, your device or your Pocket Option account. It is stored only on your phone and is sent only to our access server over HTTPS when the application signs in; it is never shown on screen and never sent to our quote service. Our database keeps only its fingerprint, so the ID itself cannot be recovered from it.</p>
+<p><b>The ID is tied to this installation of the application on your home screen, not to you or to your Pocket Option account.</b> If you delete the icon and add it again, clear the browser's site data, or install the application on another phone, a new ID and a new access code are created; your manager can transfer your access to the new code. On iPhone the application on the home screen and the same page open in a Safari tab are two different installations with two different codes.</p>
+<h2>3. What is stored on your device</h2>
+<p>The application keeps on your phone (in the browser storage of the installed application): the installation ID, your access code, a note that the installation hint was shown, and a cached copy of the application's own files so that it opens without network. A session token used to check your access plan is kept in the application's memory only while it runs. No quotes and no analysis results are stored. Deleting the application from the home screen (and, in a browser tab, clearing site data) removes this data.</p>
+<h2>4. Requests to our servers</h2>
+<p><b>Access database.</b> To check your access the application sends to our access server the installation ID (when it signs in) or the session token, together with the product name, and receives your access code, plan, expiry date and the number of analyses left today. The access database is hosted by Supabase, acting as our data processor; access to it is restricted to the specific server functions required to operate the service.</p>
+<p><b>Quote service.</b> Quotes, the list of pairs, the market activity list and the analysis itself come from our own quote service at <code>https://zf-cryptokiller.com/api</code>. With each analysis request the application sends the session token, and the quote service asks the access database to confirm your plan and to count one analysis against it. The quote service never receives your installation ID. It keeps no log of visitors' addresses — only per-minute counts of allowed and refused analyses.</p>
+<p>The application makes no other network requests. The "Open Pocket Option" button is an ordinary link that opens the platform's website in your browser; nothing is sent with it.</p>
+<h2>5. What we do NOT do</h2><ul>
+<li>We do not have, read or store your Pocket Option login, account, balance, trades or any financial information. The application does not sign in to the platform and cannot place, modify or cancel trades.</li>
+<li>We do not track your browsing or activity in other applications or on other websites.</li>
+<li>We do not collect your location, contacts, phone identifiers or browser fingerprints.</li>
+<li>We do not use analytics, advertising or third-party trackers, and we do not sell or share your data.</li></ul>
+<h2>6. Where the quotes come from and where analysis happens</h2>
+<p>Our quote service connects, from our server, to the platform's own <b>public</b> demo quote feed as a guest and receives quotes of crypto pairs. No account and no credentials are involved. The analysis is computed on our server from these quotes and is shown to you in the application; it is not transmitted anywhere else. Analysis is not trading advice and can be wrong.</p>
+<h2>7. Data retention and your rights</h2>
+<p>Access data is kept while your access code exists. You may request access to, correction of, or deletion of the data linked to your access code at any time by contacting us at the address below.</p>
+<h2>8. Changes</h2>
+<p>If the application starts to collect other data, this policy will be updated before that version is published.</p>
+<h2>9. Contact</h2>
+<p>For any privacy request or question, contact: <a href="mailto:pocketagentdevelop@gmail.com">pocketagentdevelop@gmail.com</a></p>
+<footer>Last updated: 9 October 2026</footer>
+</body></html>
